@@ -1,5 +1,6 @@
 {
 	"RussellSquare.ttf": null,
+	"RussellSquareth.ttf": 1798953345,
 	"global.js": 1012714159,
 	"patch.js": 1994747729,
 	"th11/face/enemy6/face06ct.png": null,
